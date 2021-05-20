@@ -44,6 +44,7 @@ The folder generated contains three files:
 > * `.qpf` - This file contains some of the project's general settings, such as name, date and version of software. Double click it to open your project in Quartus Prime.  
 > * `.v` - This is where the magic happens, it's the Verilog file. This file is where you write the code for your project. Feel free to edit it in your favorite editor / Quartus Prime.  
 
-Thats it! Now you can open your `.qpf` file with Quartus Prime and start playing with your Kiwi FPGA-ESP32 Development board.
+Thats it! Now you can open your `.qpf` file with Quartus Prime and start playing with your Kiwi FPGA-ESP32 Development board. 
+Good luck! 
 
 
