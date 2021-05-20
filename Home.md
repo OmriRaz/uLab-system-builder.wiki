@@ -1,4 +1,4 @@
-## **Using the µLab Project Generator**
+# **Using the µLab Project Generator**
 
 the µLab Project Generator is an open source software, used to generate project settings and pin assignments for the µLab FPGA Development boards.  
 The software is currently not available in a precompiled executable, but it will be available soon.  
